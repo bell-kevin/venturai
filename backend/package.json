@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@auth/core": "0.41.3",
-    "@convex-dev/auth": "^0.0.91",
+    "@convex-dev/auth": "^0.0.95",
     "convex": "^1.32.0",
     "zod": "^4.6.6"
   },
